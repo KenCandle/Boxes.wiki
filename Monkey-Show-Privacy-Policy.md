@@ -1,4 +1,4 @@
-                                              ### PRIVACY POLICY
+### PRIVACY POLICY
 
 Last Updated: 10-04-2018
 
